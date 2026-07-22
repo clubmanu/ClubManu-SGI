@@ -1,0 +1,6 @@
+@ClubManu.Api_HostAddress = http://localhost:5118
+
+GET {{ClubManu.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

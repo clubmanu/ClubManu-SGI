@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/ClubManu.Api/ClubManu.Api.csproj" />
+  </Folder>
+</Solution>
